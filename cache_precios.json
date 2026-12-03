@@ -1,0 +1,74 @@
+[
+    {
+        "skin": "Desert Eagle | Blaze (Factory New)",
+        "precio_steam": 461.16,
+        "precio_csfloat": 434.0,
+        "ganancia_cs_a_steam": -9.68,
+        "ganancia_steam_a_cs": -7.77,
+        "ultima_actualizacion": 1796274139.9734993
+    },
+    {
+        "skin": "AK-47 | Fire Serpent (Minimal Wear)",
+        "precio_steam": 779.82,
+        "precio_csfloat": 694.87,
+        "ganancia_cs_a_steam": -4.61,
+        "ganancia_steam_a_cs": -12.68,
+        "ultima_actualizacion": 1796274150.9512084
+    },
+    {
+        "skin": "AWP | Asiimov (Field-Tested)",
+        "precio_steam": 81.17,
+        "precio_csfloat": 74.29,
+        "ganancia_cs_a_steam": -7.13,
+        "ganancia_steam_a_cs": -10.31,
+        "ultima_actualizacion": 1796274161.9372976
+    },
+    {
+        "skin": "USP-S | Kill Confirmed (Factory New)",
+        "precio_steam": 190.99,
+        "precio_csfloat": 184.36,
+        "ganancia_cs_a_steam": -11.94,
+        "ganancia_steam_a_cs": -5.4,
+        "ultima_actualizacion": 1796274172.8445446
+    },
+    {
+        "skin": "AK-47 | Bloodsport (Factory New)",
+        "precio_steam": 121.04,
+        "precio_csfloat": 108.06,
+        "ganancia_cs_a_steam": -4.79,
+        "ganancia_steam_a_cs": -12.51,
+        "ultima_actualizacion": 1796274183.9275057
+    },
+    {
+        "skin": "M4A1-S | Printstream (Factory New)",
+        "precio_steam": 286.99,
+        "precio_csfloat": 276.0,
+        "ganancia_cs_a_steam": -11.62,
+        "ganancia_steam_a_cs": -5.75,
+        "ultima_actualizacion": 1796274194.7871153
+    },
+    {
+        "skin": "AK-47 | The Empress (Factory New)",
+        "precio_steam": 165.9,
+        "precio_csfloat": 151.01,
+        "ganancia_cs_a_steam": -6.62,
+        "ganancia_steam_a_cs": -10.8,
+        "ultima_actualizacion": 1796274205.6513178
+    },
+    {
+        "skin": "AWP | Lightning Strike (Factory New)",
+        "precio_steam": 350.78,
+        "precio_csfloat": 322.45,
+        "ganancia_cs_a_steam": -7.53,
+        "ganancia_steam_a_cs": -9.91,
+        "ultima_actualizacion": 1796274216.6055794
+    },
+    {
+        "skin": "Glock-18 | Fade (Factory New)",
+        "precio_steam": 1115.14,
+        "precio_csfloat": 1031.56,
+        "ganancia_cs_a_steam": -8.11,
+        "ganancia_steam_a_cs": -9.35,
+        "ultima_actualizacion": 1796274227.6649354
+    }
+]
